@@ -1,0 +1,19 @@
+{
+  "sample_runtime": "Google Colab Free Tier",
+  "runtime_version": "2026.07",
+  "runtime_type": "CPU",
+  "os": "Ubuntu 22.04.5 LTS",
+  "arch": "x86_64",
+  "python_colab": "3.12.13",
+  "python_recorded": "3.12.13",
+  "parser": "docling==2.146.0",
+  "parser_fallback": "unstructured==0.27.36",
+  "ocr": "ocrmypdf==17.13.0",
+  "tesseract": "5.5.4",
+  "embedding_model": "BAAI/bge-m3",
+  "embedding_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "embedding_dimension": 1024,
+  "qdrant_client": "1.20.0",
+  "transformers": "5.22.1",
+  "torch_recorded": "2.11.0+cpu"
+}

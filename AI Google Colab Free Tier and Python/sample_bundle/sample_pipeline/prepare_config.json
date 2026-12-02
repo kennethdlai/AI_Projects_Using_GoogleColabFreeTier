@@ -1,0 +1,11 @@
+{
+  "boilerplate_lines": [
+    "Internal shop copy. Do not post this note off site."
+  ],
+  "shingle_size": 5,
+  "near_jaccard": 0.5,
+  "chunk_chars": 400,
+  "chunk_overlap": 50,
+  "english_words": ["a", "an", "the", "of", "to", "and", "for", "is", "on", "in", "it", "do", "not", "with", "from", "leave", "was"],
+  "spanish_words": ["la", "el", "los", "las", "de", "del", "esta", "no", "usar", "hasta", "para", "por"]
+}

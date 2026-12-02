@@ -1,0 +1,15 @@
+model google/embeddinggemma-2
+embedding weights updated False
+sentence-transformers 6.2.0
+pymilvus 3.0.3
+milvus-lite 3.2.2
+transformers 5.22.2
+torch 2.15.0+cpu
+python 3.12.10
+collection mcux_all_chunks
+metric COSINE
+dim 768
+rows 627
+pages 148
+required pages present [10, 15, 18, 20]
+chunk ids match the training rows

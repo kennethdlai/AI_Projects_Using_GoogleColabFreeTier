@@ -1,0 +1,15 @@
+{
+  "chunk_overlap": 50,
+  "chunk_size": 400,
+  "document_id": "f6a3403ffafb3a8f3d2664dcd8176f1e8743cd23d019c5d9f631f00a115cc245",
+  "pages": 148,
+  "required_pages_present": [
+    10,
+    15,
+    18,
+    20
+  ],
+  "rows": 627,
+  "train_rows": 504,
+  "validation_rows": 123
+}

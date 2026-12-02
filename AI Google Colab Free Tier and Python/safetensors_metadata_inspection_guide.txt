@@ -1,0 +1,708 @@
+================================================================================
+SAFETENSORS MODEL METADATA & TENSOR INVENTORY
+================================================================================
+
+1. MODEL SUMMARY
+--------------------------------------------------------------------------------
+- Format: PyTorch (pt) in Safetensors binary format
+- Architecture: 6-Layer Transformer Encoder (MiniLM-L6 / BERT-based)
+- Task Head: Binary Classification / Scalar Regression (1 output unit)
+- Precision: 32-bit Floating Point (F32 / float32)
+- Total Tensors: 105
+- Total Parameters: 22,713,601
+- Total Tensor Payload Size: 90,854,404 bytes (~86.65 MB / ~90.85 MB decimal)
+
+Architectural Dimensions:
+- Vocabulary Size: 30,522
+- Max Sequence Length: 512
+- Hidden Size: 384
+- Intermediate (FFN) Size: 1,536
+- Token Type Vocab Size: 2
+
+================================================================================
+2. COMPLETE TENSOR INVENTORY & BYTE OFFSETS
+================================================================================
+Note: Byte offsets are relative to the end of the JSON header (data start = byte 0).
+
+--- Embeddings (5 Tensors | 11,918,592 params | 47,674,368 bytes) ---
+1.  bert.embeddings.LayerNorm.bias                 | F32 | [384]        | 0 -> 1,536
+2.  bert.embeddings.LayerNorm.weight               | F32 | [384]        | 1,536 -> 3,072
+3.  bert.embeddings.position_embeddings.weight     | F32 | [512, 384]   | 3,072 -> 789,504
+4.  bert.embeddings.token_type_embeddings.weight   | F32 | [2, 384]     | 789,504 -> 792,576
+5.  bert.embeddings.word_embeddings.weight         | F32 | [30522, 384] | 792,576 -> 47,674,368
+
+--- Encoder Layer 0 (16 Tensors | 1,774,464 params | 7,097,856 bytes) ---
+6.  bert.encoder.layer.0.attention.output.LayerNorm.bias   | F32 | [384]       | 47,674,368 -> 47,675,904
+7.  bert.encoder.layer.0.attention.output.LayerNorm.weight | F32 | [384]       | 47,675,904 -> 47,677,440
+8.  bert.encoder.layer.0.attention.output.dense.bias       | F32 | [384]       | 47,677,440 -> 47,678,976
+9.  bert.encoder.layer.0.attention.output.dense.weight     | F32 | [384, 384]  | 47,678,976 -> 48,268,800
+10. bert.encoder.layer.0.attention.self.key.bias           | F32 | [384]       | 48,268,800 -> 48,270,336
+11. bert.encoder.layer.0.attention.self.key.weight         | F32 | [384, 384]  | 48,270,336 -> 48,860,160
+12. bert.encoder.layer.0.attention.self.query.bias         | F32 | [384]       | 48,860,160 -> 48,861,696
+13. bert.encoder.layer.0.attention.self.query.weight       | F32 | [384, 384]  | 48,861,696 -> 49,451,520
+14. bert.encoder.layer.0.attention.self.value.bias         | F32 | [384]       | 49,451,520 -> 49,453,056
+15. bert.encoder.layer.0.attention.self.value.weight       | F32 | [384, 384]  | 49,453,056 -> 50,042,880
+16. bert.encoder.layer.0.intermediate.dense.bias           | F32 | [1536]      | 50,042,880 -> 50,049,024
+17. bert.encoder.layer.0.intermediate.dense.weight         | F32 | [1536, 384] | 50,049,024 -> 52,408,320
+18. bert.encoder.layer.0.output.LayerNorm.bias             | F32 | [384]       | 52,408,320 -> 52,409,856
+19. bert.encoder.layer.0.output.LayerNorm.weight           | F32 | [384]       | 52,409,856 -> 52,411,392
+20. bert.encoder.layer.0.output.dense.bias                 | F32 | [384]       | 52,411,392 -> 52,412,928
+21. bert.encoder.layer.0.output.dense.weight               | F32 | [384, 1536] | 52,412,928 -> 54,772,224
+
+--- Encoder Layer 1 (16 Tensors | 1,774,464 params | 7,097,856 bytes) ---
+22. bert.encoder.layer.1.attention.output.LayerNorm.bias   | F32 | [384]       | 54,772,224 -> 54,773,760
+23. bert.encoder.layer.1.attention.output.LayerNorm.weight | F32 | [384]       | 54,773,760 -> 54,775,296
+24. bert.encoder.layer.1.attention.output.dense.bias       | F32 | [384]       | 54,775,296 -> 54,776,832
+25. bert.encoder.layer.1.attention.output.dense.weight     | F32 | [384, 384]  | 54,776,832 -> 55,366,656
+26. bert.encoder.layer.1.attention.self.key.bias           | F32 | [384]       | 55,366,656 -> 55,368,192
+27. bert.encoder.layer.1.attention.self.key.weight         | F32 | [384, 384]  | 55,368,192 -> 55,958,016
+28. bert.encoder.layer.1.attention.self.query.bias         | F32 | [384]       | 55,958,016 -> 55,959,552
+29. bert.encoder.layer.1.attention.self.query.weight       | F32 | [384, 384]  | 55,959,552 -> 56,549,376
+30. bert.encoder.layer.1.attention.self.value.bias         | F32 | [384]       | 56,549,376 -> 56,550,912
+31. bert.encoder.layer.1.attention.self.value.weight       | F32 | [384, 384]  | 56,550,912 -> 57,140,736
+32. bert.encoder.layer.1.intermediate.dense.bias           | F32 | [1536]      | 57,140,736 -> 57,146,880
+33. bert.encoder.layer.1.intermediate.dense.weight         | F32 | [1536, 384] | 57,146,880 -> 59,506,176
+34. bert.encoder.layer.1.output.LayerNorm.bias             | F32 | [384]       | 59,506,176 -> 59,507,712
+35. bert.encoder.layer.1.output.LayerNorm.weight           | F32 | [384]       | 59,507,712 -> 59,509,248
+36. bert.encoder.layer.1.output.dense.bias                 | F32 | [384]       | 59,509,248 -> 59,510,784
+37. bert.encoder.layer.1.output.dense.weight               | F32 | [384, 1536] | 59,510,784 -> 61,870,080
+
+--- Encoder Layer 2 (16 Tensors | 1,774,464 params | 7,097,856 bytes) ---
+38. bert.encoder.layer.2.attention.output.LayerNorm.bias   | F32 | [384]       | 61,870,080 -> 61,871,616
+39. bert.encoder.layer.2.attention.output.LayerNorm.weight | F32 | [384]       | 61,871,616 -> 61,873,152
+40. bert.encoder.layer.2.attention.output.dense.bias       | F32 | [384]       | 61,873,152 -> 61,874,688
+41. bert.encoder.layer.2.attention.output.dense.weight     | F32 | [384, 384]  | 61,874,688 -> 62,464,512
+42. bert.encoder.layer.2.attention.self.key.bias           | F32 | [384]       | 62,464,512 -> 62,466,048
+43. bert.encoder.layer.2.attention.self.key.weight         | F32 | [384, 384]  | 62,466,048 -> 63,055,872
+44. bert.encoder.layer.2.attention.self.query.bias         | F32 | [384]       | 63,055,872 -> 63,057,408
+45. bert.encoder.layer.2.attention.self.query.weight       | F32 | [384, 384]  | 63,057,408 -> 63,647,232
+46. bert.encoder.layer.2.attention.self.value.bias         | F32 | [384]       | 63,647,232 -> 63,648,768
+47. bert.encoder.layer.2.attention.self.value.weight       | F32 | [384, 384]  | 63,648,768 -> 64,238,592
+48. bert.encoder.layer.2.intermediate.dense.bias           | F32 | [1536]      | 64,238,592 -> 64,244,736
+49. bert.encoder.layer.2.intermediate.dense.weight         | F32 | [1536, 384] | 64,244,736 -> 66,604,032
+50. bert.encoder.layer.2.output.LayerNorm.bias             | F32 | [384]       | 66,604,032 -> 66,605,568
+51. bert.encoder.layer.2.output.LayerNorm.weight           | F32 | [384]       | 66,605,568 -> 66,607,104
+52. bert.encoder.layer.2.output.dense.bias                 | F32 | [384]       | 66,607,104 -> 66,608,640
+53. bert.encoder.layer.2.output.dense.weight               | F32 | [384, 1536] | 66,608,640 -> 68,967,936
+
+--- Encoder Layer 3 (16 Tensors | 1,774,464 params | 7,097,856 bytes) ---
+54. bert.encoder.layer.3.attention.output.LayerNorm.bias   | F32 | [384]       | 68,967,936 -> 68,969,472
+55. bert.encoder.layer.3.attention.output.LayerNorm.weight | F32 | [384]       | 68,969,472 -> 68,971,008
+56. bert.encoder.layer.3.attention.output.dense.bias       | F32 | [384]       | 68,971,008 -> 68,972,544
+57. bert.encoder.layer.3.attention.output.dense.weight     | F32 | [384, 384]  | 68,972,544 -> 69,562,368
+58. bert.encoder.layer.3.attention.self.key.bias           | F32 | [384]       | 69,562,368 -> 69,563,904
+59. bert.encoder.layer.3.attention.self.key.weight         | F32 | [384, 384]  | 69,563,904 -> 70,153,728
+60. bert.encoder.layer.3.attention.self.query.bias         | F32 | [384]       | 70,153,728 -> 70,155,264
+61. bert.encoder.layer.3.attention.self.query.weight       | F32 | [384, 384]  | 70,155,264 -> 70,745,088
+62. bert.encoder.layer.3.attention.self.value.bias         | F32 | [384]       | 70,745,088 -> 70,746,624
+63. bert.encoder.layer.3.attention.self.value.weight       | F32 | [384, 384]  | 70,746,624 -> 71,336,448
+64. bert.encoder.layer.3.intermediate.dense.bias           | F32 | [1536]      | 71,336,448 -> 71,342,592
+65. bert.encoder.layer.3.intermediate.dense.weight         | F32 | [1536, 384] | 71,342,592 -> 73,701,888
+66. bert.encoder.layer.3.output.LayerNorm.bias             | F32 | [384]       | 73,701,888 -> 73,703,424
+67. bert.encoder.layer.3.output.LayerNorm.weight           | F32 | [384]       | 73,703,424 -> 73,704,960
+68. bert.encoder.layer.3.output.dense.bias                 | F32 | [384]       | 73,704,960 -> 73,706,496
+69. bert.encoder.layer.3.output.dense.weight               | F32 | [384, 1536] | 73,706,496 -> 76,065,792
+
+--- Encoder Layer 4 (16 Tensors | 1,774,464 params | 7,097,856 bytes) ---
+70. bert.encoder.layer.4.attention.output.LayerNorm.bias   | F32 | [384]       | 76,065,792 -> 76,067,328
+71. bert.encoder.layer.4.attention.output.LayerNorm.weight | F32 | [384]       | 76,067,328 -> 76,068,864
+72. bert.encoder.layer.4.attention.output.dense.bias       | F32 | [384]       | 76,068,864 -> 76,070,400
+73. bert.encoder.layer.4.attention.output.dense.weight     | F32 | [384, 384]  | 76,070,400 -> 76,660,224
+74. bert.encoder.layer.4.attention.self.key.bias           | F32 | [384]       | 76,660,224 -> 76,661,760
+75. bert.encoder.layer.4.attention.self.key.weight         | F32 | [384, 384]  | 76,661,760 -> 77,251,584
+76. bert.encoder.layer.4.attention.self.query.bias         | F32 | [384]       | 77,251,584 -> 77,253,120
+77. bert.encoder.layer.4.attention.self.query.weight       | F32 | [384, 384]  | 77,253,120 -> 77,842,944
+78. bert.encoder.layer.4.attention.self.value.bias         | F32 | [384]       | 77,842,944 -> 77,844,480
+79. bert.encoder.layer.4.attention.self.value.weight       | F32 | [384, 384]  | 77,844,480 -> 78,434,304
+80. bert.encoder.layer.4.intermediate.dense.bias           | F32 | [1536]      | 78,434,304 -> 78,440,448
+81. bert.encoder.layer.4.intermediate.dense.weight         | F32 | [1536, 384] | 78,440,448 -> 80,799,744
+82. bert.encoder.layer.4.output.LayerNorm.bias             | F32 | [384]       | 80,799,744 -> 80,801,280
+83. bert.encoder.layer.4.output.LayerNorm.weight           | F32 | [384]       | 80,801,280 -> 80,802,816
+84. bert.encoder.layer.4.output.dense.bias                 | F32 | [384]       | 80,802,816 -> 80,804,352
+85. bert.encoder.layer.4.output.dense.weight               | F32 | [384, 1536] | 80,804,352 -> 83,163,648
+
+--- Encoder Layer 5 (16 Tensors | 1,774,464 params | 7,097,856 bytes) ---
+86.  bert.encoder.layer.5.attention.output.LayerNorm.bias   | F32 | [384]       | 83,163,648 -> 83,165,184
+87.  bert.encoder.layer.5.attention.output.LayerNorm.weight | F32 | [384]       | 83,165,184 -> 83,166,720
+88.  bert.encoder.layer.5.attention.output.dense.bias       | F32 | [384]       | 83,166,720 -> 83,168,256
+89.  bert.encoder.layer.5.attention.output.dense.weight     | F32 | [384, 384]  | 83,168,256 -> 83,758,080
+90.  bert.encoder.layer.5.attention.self.key.bias           | F32 | [384]       | 83,758,080 -> 83,759,616
+91.  bert.encoder.layer.5.attention.self.key.weight         | F32 | [384, 384]  | 83,759,616 -> 84,349,440
+92.  bert.encoder.layer.5.attention.self.query.bias         | F32 | [384]       | 84,349,440 -> 84,350,976
+93.  bert.encoder.layer.5.attention.self.query.weight       | F32 | [384, 384]  | 84,350,976 -> 84,940,800
+94.  bert.encoder.layer.5.attention.self.value.bias         | F32 | [384]       | 84,940,800 -> 84,942,336
+95.  bert.encoder.layer.5.attention.self.value.weight       | F32 | [384, 384]  | 84,942,336 -> 85,532,160
+96.  bert.encoder.layer.5.intermediate.dense.bias           | F32 | [1536]      | 85,532,160 -> 85,538,304
+97.  bert.encoder.layer.5.intermediate.dense.weight         | F32 | [1536, 384] | 85,538,304 -> 87,897,600
+98.  bert.encoder.layer.5.output.LayerNorm.bias             | F32 | [384]       | 87,897,600 -> 87,899,136
+99.  bert.encoder.layer.5.output.LayerNorm.weight           | F32 | [384]       | 87,899,136 -> 87,900,672
+100. bert.encoder.layer.5.output.dense.bias                 | F32 | [384]       | 87,900,672 -> 87,902,208
+101. bert.encoder.layer.5.output.dense.weight               | F32 | [384, 1536] | 87,902,208 -> 90,261,504
+
+--- Pooler & Classifier Head (4 Tensors | 148,225 params | 592,900 bytes) ---
+102. bert.pooler.dense.bias   | F32 | [384]      | 90,261,504 -> 90,263,040
+103. bert.pooler.dense.weight | F32 | [384, 384] | 90,263,040 -> 90,852,864
+104. classifier.bias          | F32 | [1]        | 90,852,864 -> 90,852,868
+105. classifier.weight        | F32 | [1, 384]   | 90,852,868 -> 90,854,404
+
+================================================================================
+3. PYTHON SCRIPT TO INSPECT ALL NUMERICAL TENSOR VALUES
+================================================================================
+Run this script locally (requires: pip install safetensors numpy) to inspect
+statistics (min, max, mean, std, NaN/Inf checks) and sample values for every
+tensor in your file:
+
+```python
+import numpy as np
+from safetensors import safe_open
+
+FILE_PATH = "model.safetensors"  # Update with your local filename
+
+with safe_open(FILE_PATH, framework="numpy", device="cpu") as f:
+    print("Metadata:", f.metadata())
+    print("-" * 80)
+    for key in f.keys():
+        tensor = f.get_tensor(key)
+        has_nan = np.isnan(tensor).any()
+        has_inf = np.isinf(tensor).any()
+        print(f"Tensor: {key}")
+        print(f"  Shape: {tensor.shape} | Dtype: {tensor.dtype}")
+        print(f"  Min: {tensor.min():.6f} | Max: {tensor.max():.6f} | Mean: {tensor.mean():.6f} | Std: {tensor.std():.6f}")
+        print(f"  NaN: {has_nan} | Inf: {has_inf}")
+        print(f"  First 5 values: {tensor.flatten()[:5]}")
+        print("-" * 80)
+```
+
+================================================================================
+4. RAW JSON HEADER
+================================================================================
+{
+  "__metadata__": {
+    "format": "pt"
+  },
+  "bert.embeddings.LayerNorm.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [0, 1536]
+  },
+  "bert.embeddings.LayerNorm.weight": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [1536, 3072]
+  },
+  "bert.embeddings.position_embeddings.weight": {
+    "dtype": "F32",
+    "shape": [512, 384],
+    "data_offsets": [3072, 789504]
+  },
+  "bert.embeddings.token_type_embeddings.weight": {
+    "dtype": "F32",
+    "shape": [2, 384],
+    "data_offsets": [789504, 792576]
+  },
+  "bert.embeddings.word_embeddings.weight": {
+    "dtype": "F32",
+    "shape": [30522, 384],
+    "data_offsets": [792576, 47674368]
+  },
+  "bert.encoder.layer.0.attention.output.LayerNorm.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [47674368, 47675904]
+  },
+  "bert.encoder.layer.0.attention.output.LayerNorm.weight": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [47675904, 47677440]
+  },
+  "bert.encoder.layer.0.attention.output.dense.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [47677440, 47678976]
+  },
+  "bert.encoder.layer.0.attention.output.dense.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [47678976, 48268800]
+  },
+  "bert.encoder.layer.0.attention.self.key.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [48268800, 48270336]
+  },
+  "bert.encoder.layer.0.attention.self.key.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [48270336, 48860160]
+  },
+  "bert.encoder.layer.0.attention.self.query.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [48860160, 48861696]
+  },
+  "bert.encoder.layer.0.attention.self.query.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [48861696, 49451520]
+  },
+  "bert.encoder.layer.0.attention.self.value.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [49451520, 49453056]
+  },
+  "bert.encoder.layer.0.attention.self.value.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [49453056, 50042880]
+  },
+  "bert.encoder.layer.0.intermediate.dense.bias": {
+    "dtype": "F32",
+    "shape": [1536],
+    "data_offsets": [50042880, 50049024]
+  },
+  "bert.encoder.layer.0.intermediate.dense.weight": {
+    "dtype": "F32",
+    "shape": [1536, 384],
+    "data_offsets": [50049024, 52408320]
+  },
+  "bert.encoder.layer.0.output.LayerNorm.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [52408320, 52409856]
+  },
+  "bert.encoder.layer.0.output.LayerNorm.weight": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [52409856, 52411392]
+  },
+  "bert.encoder.layer.0.output.dense.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [52411392, 52412928]
+  },
+  "bert.encoder.layer.0.output.dense.weight": {
+    "dtype": "F32",
+    "shape": [384, 1536],
+    "data_offsets": [52412928, 54772224]
+  },
+  "bert.encoder.layer.1.attention.output.LayerNorm.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [54772224, 54773760]
+  },
+  "bert.encoder.layer.1.attention.output.LayerNorm.weight": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [54773760, 54775296]
+  },
+  "bert.encoder.layer.1.attention.output.dense.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [54775296, 54776832]
+  },
+  "bert.encoder.layer.1.attention.output.dense.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [54776832, 55366656]
+  },
+  "bert.encoder.layer.1.attention.self.key.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [55366656, 55368192]
+  },
+  "bert.encoder.layer.1.attention.self.key.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [55368192, 55958016]
+  },
+  "bert.encoder.layer.1.attention.self.query.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [55958016, 55959552]
+  },
+  "bert.encoder.layer.1.attention.self.query.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [55959552, 56549376]
+  },
+  "bert.encoder.layer.1.attention.self.value.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [56549376, 56550912]
+  },
+  "bert.encoder.layer.1.attention.self.value.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [56550912, 57140736]
+  },
+  "bert.encoder.layer.1.intermediate.dense.bias": {
+    "dtype": "F32",
+    "shape": [1536],
+    "data_offsets": [57140736, 57146880]
+  },
+  "bert.encoder.layer.1.intermediate.dense.weight": {
+    "dtype": "F32",
+    "shape": [1536, 384],
+    "data_offsets": [57146880, 59506176]
+  },
+  "bert.encoder.layer.1.output.LayerNorm.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [59506176, 59507712]
+  },
+  "bert.encoder.layer.1.output.LayerNorm.weight": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [59507712, 59509248]
+  },
+  "bert.encoder.layer.1.output.dense.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [59509248, 59510784]
+  },
+  "bert.encoder.layer.1.output.dense.weight": {
+    "dtype": "F32",
+    "shape": [384, 1536],
+    "data_offsets": [59510784, 61870080]
+  },
+  "bert.encoder.layer.2.attention.output.LayerNorm.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [61870080, 61871616]
+  },
+  "bert.encoder.layer.2.attention.output.LayerNorm.weight": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [61871616, 61873152]
+  },
+  "bert.encoder.layer.2.attention.output.dense.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [61873152, 61874688]
+  },
+  "bert.encoder.layer.2.attention.output.dense.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [61874688, 62464512]
+  },
+  "bert.encoder.layer.2.attention.self.key.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [62464512, 62466048]
+  },
+  "bert.encoder.layer.2.attention.self.key.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [62466048, 63055872]
+  },
+  "bert.encoder.layer.2.attention.self.query.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [63055872, 63057408]
+  },
+  "bert.encoder.layer.2.attention.self.query.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [63057408, 63647232]
+  },
+  "bert.encoder.layer.2.attention.self.value.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [63647232, 63648768]
+  },
+  "bert.encoder.layer.2.attention.self.value.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [63648768, 64238592]
+  },
+  "bert.encoder.layer.2.intermediate.dense.bias": {
+    "dtype": "F32",
+    "shape": [1536],
+    "data_offsets": [64238592, 64244736]
+  },
+  "bert.encoder.layer.2.intermediate.dense.weight": {
+    "dtype": "F32",
+    "shape": [1536, 384],
+    "data_offsets": [64244736, 66604032]
+  },
+  "bert.encoder.layer.2.output.LayerNorm.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [66604032, 66605568]
+  },
+  "bert.encoder.layer.2.output.LayerNorm.weight": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [66605568, 66607104]
+  },
+  "bert.encoder.layer.2.output.dense.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [66607104, 66608640]
+  },
+  "bert.encoder.layer.2.output.dense.weight": {
+    "dtype": "F32",
+    "shape": [384, 1536],
+    "data_offsets": [66608640, 68967936]
+  },
+  "bert.encoder.layer.3.attention.output.LayerNorm.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [68967936, 68969472]
+  },
+  "bert.encoder.layer.3.attention.output.LayerNorm.weight": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [68969472, 68971008]
+  },
+  "bert.encoder.layer.3.attention.output.dense.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [68971008, 68972544]
+  },
+  "bert.encoder.layer.3.attention.output.dense.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [68972544, 69562368]
+  },
+  "bert.encoder.layer.3.attention.self.key.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [69562368, 69563904]
+  },
+  "bert.encoder.layer.3.attention.self.key.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [69563904, 70153728]
+  },
+  "bert.encoder.layer.3.attention.self.query.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [70153728, 70155264]
+  },
+  "bert.encoder.layer.3.attention.self.query.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [70155264, 70745088]
+  },
+  "bert.encoder.layer.3.attention.self.value.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [70745088, 70746624]
+  },
+  "bert.encoder.layer.3.attention.self.value.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [70746624, 71336448]
+  },
+  "bert.encoder.layer.3.intermediate.dense.bias": {
+    "dtype": "F32",
+    "shape": [1536],
+    "data_offsets": [71336448, 71342592]
+  },
+  "bert.encoder.layer.3.intermediate.dense.weight": {
+    "dtype": "F32",
+    "shape": [1536, 384],
+    "data_offsets": [71342592, 73701888]
+  },
+  "bert.encoder.layer.3.output.LayerNorm.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [73701888, 73703424]
+  },
+  "bert.encoder.layer.3.output.LayerNorm.weight": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [73703424, 73704960]
+  },
+  "bert.encoder.layer.3.output.dense.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [73704960, 73706496]
+  },
+  "bert.encoder.layer.3.output.dense.weight": {
+    "dtype": "F32",
+    "shape": [384, 1536],
+    "data_offsets": [73706496, 76065792]
+  },
+  "bert.encoder.layer.4.attention.output.LayerNorm.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [76065792, 76067328]
+  },
+  "bert.encoder.layer.4.attention.output.LayerNorm.weight": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [76067328, 76068864]
+  },
+  "bert.encoder.layer.4.attention.output.dense.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [76068864, 76070400]
+  },
+  "bert.encoder.layer.4.attention.output.dense.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [76070400, 76660224]
+  },
+  "bert.encoder.layer.4.attention.self.key.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [76660224, 76661760]
+  },
+  "bert.encoder.layer.4.attention.self.key.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [76661760, 77251584]
+  },
+  "bert.encoder.layer.4.attention.self.query.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [77251584, 77253120]
+  },
+  "bert.encoder.layer.4.attention.self.query.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [77253120, 77842944]
+  },
+  "bert.encoder.layer.4.attention.self.value.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [77842944, 77844480]
+  },
+  "bert.encoder.layer.4.attention.self.value.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [77844480, 78434304]
+  },
+  "bert.encoder.layer.4.intermediate.dense.bias": {
+    "dtype": "F32",
+    "shape": [1536],
+    "data_offsets": [78434304, 78440448]
+  },
+  "bert.encoder.layer.4.intermediate.dense.weight": {
+    "dtype": "F32",
+    "shape": [1536, 384],
+    "data_offsets": [78440448, 80799744]
+  },
+  "bert.encoder.layer.4.output.LayerNorm.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [80799744, 80801280]
+  },
+  "bert.encoder.layer.4.output.LayerNorm.weight": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [80801280, 80802816]
+  },
+  "bert.encoder.layer.4.output.dense.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [80802816, 80804352]
+  },
+  "bert.encoder.layer.4.output.dense.weight": {
+    "dtype": "F32",
+    "shape": [384, 1536],
+    "data_offsets": [80804352, 83163648]
+  },
+  "bert.encoder.layer.5.attention.output.LayerNorm.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [83163648, 83165184]
+  },
+  "bert.encoder.layer.5.attention.output.LayerNorm.weight": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [83165184, 83166720]
+  },
+  "bert.encoder.layer.5.attention.output.dense.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [83166720, 83168256]
+  },
+  "bert.encoder.layer.5.attention.output.dense.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [83168256, 83758080]
+  },
+  "bert.encoder.layer.5.attention.self.key.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [83758080, 83759616]
+  },
+  "bert.encoder.layer.5.attention.self.key.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [83759616, 84349440]
+  },
+  "bert.encoder.layer.5.attention.self.query.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [84349440, 84350976]
+  },
+  "bert.encoder.layer.5.attention.self.query.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [84350976, 84940800]
+  },
+  "bert.encoder.layer.5.attention.self.value.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [84940800, 84942336]
+  },
+  "bert.encoder.layer.5.attention.self.value.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [84942336, 85532160]
+  },
+  "bert.encoder.layer.5.intermediate.dense.bias": {
+    "dtype": "F32",
+    "shape": [1536],
+    "data_offsets": [85532160, 85538304]
+  },
+  "bert.encoder.layer.5.intermediate.dense.weight": {
+    "dtype": "F32",
+    "shape": [1536, 384],
+    "data_offsets": [85538304, 87897600]
+  },
+  "bert.encoder.layer.5.output.LayerNorm.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [87897600, 87899136]
+  },
+  "bert.encoder.layer.5.output.LayerNorm.weight": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [87899136, 87900672]
+  },
+  "bert.encoder.layer.5.output.dense.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [87900672, 87902208]
+  },
+  "bert.encoder.layer.5.output.dense.weight": {
+    "dtype": "F32",
+    "shape": [384, 1536],
+    "data_offsets": [87902208, 90261504]
+  },
+  "bert.pooler.dense.bias": {
+    "dtype": "F32",
+    "shape": [384],
+    "data_offsets": [90261504, 90263040]
+  },
+  "bert.pooler.dense.weight": {
+    "dtype": "F32",
+    "shape": [384, 384],
+    "data_offsets": [90263040, 90852864]
+  },
+  "classifier.bias": {
+    "dtype": "F32",
+    "shape": [1],
+    "data_offsets": [90852864, 90852868]
+  },
+  "classifier.weight": {
+    "dtype": "F32",
+    "shape": [1, 384],
+    "data_offsets": [90852868, 90854404]
+  }
+}

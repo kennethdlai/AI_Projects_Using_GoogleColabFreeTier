@@ -1,0 +1,54 @@
+model Qwen/Qwen2.5-0.5B-Instruct
+revision 7ae557604adf67be50417f59c2c2f167def9a775
+layers 24
+hidden size 896
+intermediate size 4864
+quantization 4bit-nf4
+double quant True
+compute dtype float16
+lora r 8
+lora alpha 16
+lora dropout 0.05
+learning rate 0.0002
+grad clip 1.0
+batch size 2
+seed 1
+passes 5
+train rows 504
+validation rows 123
+longest tokens 186
+trainable params 4399104
+all params 319518592
+update uses validation rows False
+pass 1
+steps this pass 252
+steps total 252
+train error 1.930109
+validation error 2.471951
+saved pass_01
+pass 2
+steps this pass 252
+steps total 504
+train error 1.286574
+validation error 2.400599
+saved pass_02
+pass 3
+steps this pass 252
+steps total 756
+train error 0.713020
+validation error 2.585718
+saved pass_03
+pass 4
+steps this pass 252
+steps total 1008
+train error 0.393387
+validation error 2.835050
+saved pass_04
+pass 5
+steps this pass 252
+steps total 1260
+train error 0.229442
+validation error 3.262444
+saved pass_05
+weight update finished
+stop pass not chosen

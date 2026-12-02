@@ -1,0 +1,10 @@
+{
+  "landing_dir": "landing",
+  "manifest": "manifest.sqlite",
+  "store_types": ["csv", "docx", "htm", "html", "md", "pdf", "pptx", "txt", "xlsx"],
+  "text_types": ["csv", "md", "txt"],
+  "type_aliases": {
+    "htm": "html",
+    "markdown": "md"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "collection": "mcux_chunks",
+  "held_out_pages_in_hits": [],
+  "hits": [
+    {
+      "chunk_id": "p017-1400-1800",
+      "distance": 0.712277,
+      "page": 17,
+      "rank": 1,
+      "split": "train"
+    },
+    {
+      "chunk_id": "p009-0-400",
+      "distance": 0.690294,
+      "page": 9,
+      "rank": 2,
+      "split": "train"
+    },
+    {
+      "chunk_id": "p085-1750-2000",
+      "distance": 0.68992,
+      "page": 85,
+      "rank": 3,
+      "split": "train"
+    },
+    {
+      "chunk_id": "p068-0-400",
+      "distance": 0.666662,
+      "page": 68,
+      "rank": 4,
+      "split": "train"
+    },
+    {
+      "chunk_id": "p009-1750-2150",
+      "distance": 0.665149,
+      "page": 9,
+      "rank": 5,
+      "split": "train"
+    }
+  ],
+  "points": 614,
+  "query_page": 18,
+  "query_preview": "Item Description Issue Description of the problem. Origin Information on the dependency source. Target Tool that handles"
+}

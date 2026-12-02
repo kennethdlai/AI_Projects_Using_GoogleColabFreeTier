@@ -1,0 +1,23 @@
+{
+  "chunk_overlap": 50,
+  "chunk_size": 400,
+  "chunks": 614,
+  "collection": "mcux_chunks",
+  "document": "MCUXIDECTUG.pdf",
+  "document_bytes": 6428672,
+  "document_sha256": "f6a3403ffafb3a8f3d2664dcd8176f1e8743cd23d019c5d9f631f00a115cc245",
+  "embedding_dimension": 768,
+  "embedding_model": "google/embeddinggemma-2",
+  "metric": "COSINE",
+  "milvus_lite": "3.2.2",
+  "pages": 148,
+  "pypdf": "7.0.0",
+  "pymilvus": "3.0.3",
+  "python_recorded": "3.12.13",
+  "sample_runtime": "Google Colab Free Tier, runtime 2026.07, CPU",
+  "sentence_transformers": "6.2.0",
+  "torch_recorded": "2.11.0+cpu",
+  "transformers": "5.22.2",
+  "train_pages": 144,
+  "validation_pages": [10, 15, 18, 20]
+}

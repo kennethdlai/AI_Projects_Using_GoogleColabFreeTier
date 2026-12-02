@@ -1,0 +1,3 @@
+South dock is open for inbound crates.
+Sign the log when a crate moves off the truck.
+The north lift stays tagged out.

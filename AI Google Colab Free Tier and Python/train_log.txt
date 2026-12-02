@@ -1,0 +1,27 @@
+clean file 02_clean.jsonl
+rows 627
+pages 148
+train rows 504
+validation rows 123
+platform Linux 6.6.159+
+python 3.12.13
+sentence_transformers 6.2.0
+torch 2.11.0+cpu
+model sentence-transformers/all-MiniLM-L6-v2
+layers 6
+hidden size 384
+trainable params 22713216
+all params 22713216
+loss MultipleNegativesRankingLoss
+loss scale 20
+learning rate 0.00002
+batch size 16
+device cpu
+epoch 1 train 1.344750 validation 1.731077
+epoch 2 train 0.911317 validation 1.655675
+epoch 3 train 0.581868 validation 1.643242
+epoch 4 train 0.475565 validation 1.663984
+epoch 5 train 0.393900 validation 1.618784
+stop epoch 5
+stop validation 1.618784
+reloaded dimension 384
